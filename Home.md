@@ -1,3 +1,5 @@
+![Banner](https://techwithzakir.github.io/reckon_loyalty/banner.svg)
+
 # Retail CRM, Membership and Loyalty on ERPNext: POS Integration for Retail Chains
 
 Retail chains in Bangladesh want to know their customers, reward repeat purchases and connect the point of sale to the CRM. **Reckon Retail Loyalty** by Reckon Technologies Ltd. adds retail CRM, membership and loyalty to ERPNext and Frappe CRM, with an API for point-of-sale systems.
